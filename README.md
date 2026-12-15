@@ -93,3 +93,23 @@ Here are some ideas to get you started:
 <p align="center">
   <b>More exciting projects coming soon!</b>
 </p>
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/vaitheshh07">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<h3 align="center">💬 Let's Collaborate!</h3>
+
+<p align="center">
+  Interested in AI, Data Science, Web Development and creative tech projects.
+  <br/>
+  Always open to learning and collaborating!
+</p>
+
