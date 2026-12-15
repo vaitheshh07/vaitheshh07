@@ -53,3 +53,15 @@ Here are some ideas to get you started:
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Vaithesh+%F0%9F%91%8B;B.Tech+AI+%26+Data+Science+Student;Learning+Python+%26+C;Exploring+Artificial+Intelligence;Building+Creative+Projects" />
 </h2>
 
+<h2 align="center">🛠️ Technologies I'm Exploring</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,vscode,git,github&theme=dark" />
+</p>
+
+<h3 align="center">💻 My Development Setup</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=apple,vscode,github&theme=dark" />
+</p>
+
