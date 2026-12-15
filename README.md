@@ -48,3 +48,8 @@ Here are some ideas to get you started:
 ## 🌐 Connect With Me
 
 - GitHub: https://github.com/vaitheshh07
+- 
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Vaithesh+%F0%9F%91%8B;B.Tech+AI+%26+Data+Science+Student;Learning+Python+%26+C;Exploring+Artificial+Intelligence;Building+Creative+Projects" />
+</h2>
+
