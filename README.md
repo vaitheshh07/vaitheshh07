@@ -72,3 +72,19 @@ Here are some ideas to get you started:
   <img src="https://skillicons.dev/icons?i=apple,vscode,github&theme=dark" />
 </p>
 
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/vaitheshh07">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaitheshh07&repo=YOUR_REPOSITORY_NAME&theme=tokyonight" />
+  </a>
+</p>
+
+<h3 align="center">💡 What I'm Working Towards</h3>
+
+- 🤖 Exploring Artificial Intelligence
+- 🐍 Learning Python and C Programming
+- 🌐 Building Web Applications
+- 💻 Developing creative tech projects
+- 🚀 Improving my problem-solving skills
+
