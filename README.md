@@ -31,3 +31,20 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vaitheshh07&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaitheshh07&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vaitheshh07&theme=tokyonight" />
+</p>
+
+## 🌐 Connect With Me
+
+- GitHub: https://github.com/vaitheshh07
